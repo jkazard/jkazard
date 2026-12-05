@@ -1,9 +1,7 @@
 
-# Bonjour,
-
 Who is **Mapesho?**
 
-Mining Engineer | Software & Systems Engineer
+Mining Engineer | Software & Systems Professional
 
 Mapesho is an engineer—an engineer who builds (and breaks) things for the sole purpose of creating what never was, fuelled by imagination, obsession, and loads of caffeine. 
 With a background primarily in mine planning and design, he now dabbles in systems design and development, creating meaningful solutions to existing inefficiencies in real-world workflows. 
@@ -54,4 +52,4 @@ All the cool stuff is in the private (sadly) but to give you an idea:
 - Auditing Algorithms (I know, I know, Performative)
 - A couple really cool websites plus more.
 
-We (**sgDev**) will be shipping a few public projects real soon...
+Should be shipping a few public projects real soon...
