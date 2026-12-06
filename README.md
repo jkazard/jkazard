@@ -6,7 +6,7 @@ Mining Engineer | Software & Systems Professional
 Mapesho is an engineer—an engineer who builds (and breaks) things for the sole purpose of creating what never was, fuelled by imagination, obsession, and loads of caffeine. 
 With a background primarily in mine planning and design, he now dabbles in systems design and development, creating meaningful solutions to existing inefficiencies in real-world workflows. 
 
-Currently building **@sforzogroup** ; **sforzogroup.org** (main) **sforzogroup.dev** (for the cool stuff)
+Currently building **@sforzogroup** ; **sforzogroup.org** | **sforzogroup.dev**
 
 ### Larp Section
 
